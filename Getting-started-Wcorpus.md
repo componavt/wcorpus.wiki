@@ -1,12 +1,12 @@
+## Minimum requirements
+Minimum requirements for your PHP installation are as follows:
+> PHP >= 7
+
 # Introduction #
 
 Let's setup LAMP and laravel. 
 
 Enable mod_rewrite for Apache 2.4 (read [How to enable mod_rewrite for Apache 2.2](http://stackoverflow.com/questions/869092/how-to-enable-mod-rewrite-for-apache-2-4), [Enabling mod_rewrite on Windows Apache for URL rewriting](https://webdevdoor.com/php/mod_rewrite-windows-apache-url-rewriting).
-
-See [Grant privilegies](https://github.com/componavt/piwidict/wiki/Getting-started-Piwidict#grant-privilegies) in Piwidict project.
-
-See Laravel [installation](https://laravel.com/docs/5.4#installation).
 
 ## Windows ##
 Read [How To easy install Apache 2.4 and PHP 7 on Windows](http://www.awesomeprojects.xyz/2016/05/how-to-manually-install-apache-24-and.html).
@@ -29,6 +29,50 @@ DocumentRoot "E:/all/projects/git/wcorpus"
 
 ## Ubuntu ##
 ...
+
+
+## Install Laravel
+
+See Laravel [installation](https://laravel.com/docs/5.4#installation).
+
+Download the Laravel installer using Composer:
+```
+composer global require "laravel/installer"
+```
+
+Create an empty project:
+```
+laravel new wcorpus
+```
+
+
+## GitHub
+
+Clone the git repository to the created 'wcorpus-git' folder:
+```
+$ git clone https://github.com/componavt/wcorpus.git wcorpus-git
+```
+
+Copy all files from Git to the new wcorpus folder:
+```
+$ cp -a wcorpus-git/. wcorpus/
+```
+
+Remove the folder `wcorpus-git`:
+```
+rm -rf wcorpus-git
+```
+
+
+## Laravel framework file permission
+
+See [Laravel framework file permission - Security](https://laracasts.com/discuss/channels/general-discussion/laravel-framework-file-permission-security)
+
+```
+sudo chgrp -R www-data storage bootstrap/cache
+sudo chmod -R ug+rwx storage bootstrap/cache
+```
+
 
 # MySQL #
 ```
