@@ -1,0 +1,42 @@
+# Introduction #
+
+Let's setup LAMP and laravel. 
+
+Enable mod_rewrite for Apache 2.4 (read [How to enable mod_rewrite for Apache 2.2](http://stackoverflow.com/questions/869092/how-to-enable-mod-rewrite-for-apache-2-4), [Enabling mod_rewrite on Windows Apache for URL rewriting](https://webdevdoor.com/php/mod_rewrite-windows-apache-url-rewriting).
+
+See [Grant privilegies](https://github.com/componavt/piwidict/wiki/Getting-started-Piwidict#grant-privilegies) in Piwidict project.
+
+See Laravel [installation](https://laravel.com/docs/5.4#installation).
+
+## Windows ##
+Read [How To easy install Apache 2.4 and PHP 7 on Windows](http://www.awesomeprojects.xyz/2016/05/how-to-manually-install-apache-24-and.html).
+
+[Installing Apache 2.4 and PHP 7 for Development on Windows](https://danielarancibia.wordpress.com/2015/09/27/installing-apache-2-4-and-php-7-for-development-on-windows/).
+
+Apache http.conf should be:
+```
+DocumentRoot "E:/all/projects/git/wcorpus"
+<Directory "E:/all/projects/git/wcorpus">
+...
+</Directory>
+
+<VirtualHost *:80>
+   DocumentRoot  E:/all/projects/git/wcorpus/public
+</VirtualHost>
+
+```
+
+
+## Ubuntu ##
+...
+
+# MySQL #
+```
+CREATE DATABASE ruwikisource20170201;
+CREATE DATABASE wcorpus;
+
+CREATE USER 'wcorpus'@'localhost' IDENTIFIED BY 'some password';
+GRANT SELECT ON ruwikisource20170201.* TO wcorpus@'localhost' identified by 'some password';
+GRANT ALL ON wcorpus.* TO wcorpus@'localhost' identified by 'some password';
+FLUSH PRIVILEGES;
+```
