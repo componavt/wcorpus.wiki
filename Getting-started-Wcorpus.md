@@ -84,3 +84,18 @@ GRANT SELECT ON ruwikisource20170201.* TO wcorpus@'localhost' identified by 'som
 GRANT ALL ON wcorpus.* TO wcorpus@'localhost' identified by 'some password';
 FLUSH PRIVILEGES;
 ```
+
+## .env
+Renamed the .env.example file to .env
+
+Type passwords in the .env file: 
+```
+DB_DATABASE=wcorpus
+DB_USERNAME=wcorpus
+DB_PASSWORD=secret
+
+## Wikisource Database ##
+DB_WIKI_USERNAME=wcorpus
+DB_WIKI_USERPASS=secret
+DB_WIKI_DATABASE=ruwikisource20170201
+## eo Wikisource Database ##
