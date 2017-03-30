@@ -32,8 +32,12 @@ composer self-update
 
 
 ## Ubuntu ##
-...
+Git clone wcorpus project.
 
+```
+composer install
+php artisan migrate % (optional)
+```
 
 ## Install Laravel
 
@@ -43,6 +47,13 @@ Download the Laravel installer using Composer:
 ```
 composer global require "laravel/installer"
 ```
+
+### Variant 1. WCorpus project
+
+```
+composer install
+
+### Variant 2. Create new project 
 
 Create an empty project:
 ```
