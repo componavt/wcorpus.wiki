@@ -23,7 +23,11 @@ DocumentRoot "E:/all/projects/git/wcorpus"
 <VirtualHost *:80>
    DocumentRoot  E:/all/projects/git/wcorpus/public
 </VirtualHost>
+```
 
+Update Composer:
+```
+composer self-update
 ```
 
 
@@ -34,11 +38,6 @@ DocumentRoot "E:/all/projects/git/wcorpus"
 ## Install Laravel
 
 See Laravel [installation](https://laravel.com/docs/5.4#installation).
-
-Update Composer:
-```
-composer self-update
-```
 
 Download the Laravel installer using Composer:
 ```
