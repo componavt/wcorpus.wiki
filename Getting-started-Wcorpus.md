@@ -52,6 +52,7 @@ composer global require "laravel/installer"
 
 ```
 composer install
+```
 
 ### Variant 2. Create new project 
 
