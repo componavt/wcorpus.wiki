@@ -35,6 +35,11 @@ DocumentRoot "E:/all/projects/git/wcorpus"
 
 See Laravel [installation](https://laravel.com/docs/5.4#installation).
 
+Update Composer:
+```
+composer self-update
+```
+
 Download the Laravel installer using Composer:
 ```
 composer global require "laravel/installer"
