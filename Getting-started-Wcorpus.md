@@ -36,7 +36,7 @@ Git clone wcorpus project.
 
 ```
 composer install
-php artisan migrate % (optional)
+php artisan migrate REM: optional
 ```
 
 ## Install Laravel
