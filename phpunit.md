@@ -8,3 +8,9 @@ If you have errors: then run
 ```
 vendor/bin/phpunit
 ```
+
+### Create test file
+
+```
+php artisan make:test TextTest --unit
+```
