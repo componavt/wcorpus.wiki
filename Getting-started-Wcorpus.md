@@ -96,6 +96,7 @@ php artisan key:generate
 ```
 
 # MySQL #
+Case 1) Let's parse a ruwikisource database and fill the wcorpus database.
 ```
 CREATE DATABASE ruwikisource20170201;
 CREATE DATABASE wcorpus;
@@ -104,6 +105,14 @@ CREATE USER 'wcorpus'@'localhost' IDENTIFIED BY 'some password';
 GRANT SELECT ON ruwikisource20170201.* TO wcorpus@'localhost' identified by 'some password';
 GRANT ALL ON wcorpus.* TO wcorpus@'localhost' identified by 'some password';
 FLUSH PRIVILEGES;
+```
+
+Case 2) Let's upload to the MySQL the ready wcorpus database.
+```
+CREATE DATABASE wcorpus;
+USE wcorpus;
+SET NAMES utf8;
+SOURCE wcorpus.sql
 ```
 
 ## .env
