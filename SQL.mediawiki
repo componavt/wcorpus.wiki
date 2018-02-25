@@ -19,4 +19,8 @@ mysql> select distinct author_id from texts,sentences where sentences.text_id=te
 3 authors:...
 
 Number of texts written by 3 authors
+mysql> select count(*) from texts where author_id in (62, 298, 423);
+
+2651
+
 
