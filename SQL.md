@@ -1,16 +1,15 @@
 Series of SQL scripts to work with MySQL database _wcorpus_.
 
-Number of authors
+Number of authors:
 ```SQL
 use wcorpus;
 SELECT COUNT(*) FROM authors;
 ```
-
 2264
 
 IDs of authors with parsed texts:
-```
-mysql> select distinct author_id from texts,sentences where sentences.text_id=texts.id and included=1;`
+```SQL
+select distinct author_id from texts,sentences where sentences.text_id=texts.id and included=1;`
 ```
 
 There are three authors with author_id: 423, 62, 298
