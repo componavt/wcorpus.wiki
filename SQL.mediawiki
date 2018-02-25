@@ -47,3 +47,8 @@ mysql> select count(*) from sentence_wordform;
 
 4316440
 
+Number of tagged (marked) sentences
+mysql> select count(*) from lemma_sentence_synset;
+
+1519
+
