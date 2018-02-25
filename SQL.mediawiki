@@ -23,4 +23,18 @@ mysql> select count(*) from texts where author_id in (62, 298, 423);
 
 2651
 
+Number of parsed texts (included into research)
+mysql> select count(*) from texts where author_id in (62, 298, 423) and included=1;
 
+2635
+
+Number of parsed sentences
+mysql> select count(*) from sentences;
+
+332860
+
+mysql> select count(*) from wordforms;
+215262
+
+mysql> select count(*) from lemmas;
+76314
