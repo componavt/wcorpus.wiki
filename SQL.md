@@ -1,11 +1,10 @@
 Series of SQL scripts to work with MySQL database _wcorpus_.
 
-Number of authors:
+Number of authors: 2264.
 ```SQL
 use wcorpus;
 SELECT COUNT(*) FROM authors;
 ```
-2264
 
 IDs of authors with parsed texts:
 ```SQL
@@ -14,23 +13,20 @@ select distinct author_id from texts,sentences where sentences.text_id=texts.id 
 
 There are three authors with author_id: 423, 62, 298
 
-Number of texts written by 3 authors:
+Number of texts written by 3 authors: 2651.
 ```SQL
 select count(*) from texts where author_id in (62, 298, 423);`
 ```
-2651
 
-Number of parsed texts (included into research):
+Number of parsed texts (included into the research): 2635.
 ```SQL
 select count(*) from texts where author_id in (62, 298, 423) and included=1;`
 ```
-2635
 
-Number of parsed sentences:
+Number of parsed sentences: 332860.
 ```SQL
 select count(*) from sentences;`
 ```
-332860
 
 ```SQL
 select count(*) from wordforms;`
@@ -52,8 +48,7 @@ select count(*) from sentence_wordform;`
 ```
 4316440
 
-Number of manually tagged (marked) sentences:
+Number of manually tagged (marked) sentences: 1519.
 ```SQL
 select count(*) from lemma_sentence_synset;`
 ```
-1519
