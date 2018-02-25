@@ -38,3 +38,12 @@ mysql> select count(*) from wordforms;
 
 mysql> select count(*) from lemmas;
 76314
+
+mysql> select count(*) from synsets;
+
+42
+
+mysql> select count(*) from sentence_wordform;
+
+4316440
+
