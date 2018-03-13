@@ -96,6 +96,12 @@ php artisan key:generate
 ```
 
 # MySQL #
+
+Download the latest [Wikisource dump](http://download.wikimedia.org/backup-index.html) (...-pages-articles.xml.bz2, ...-pagelinks.sql.gz and ...-categorylinks.sql.gz)
+
+Import Wikisource database files into local MySQL database.
+
+
 Case 1) Let's parse a ruwikisource database and fill the wcorpus database.
 ```
 CREATE DATABASE ruwikisource20170201;
