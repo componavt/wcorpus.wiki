@@ -1,5 +1,7 @@
 Series of SQL scripts to work with MySQL database _wcorpus_.
 
+You can play with small version of this [https://figshare.com/articles/WCorpus_mysql_database_with_texts_of_3_writers/5938150/1 database with texts of 3 writers].
+
 Number of authors: 2264.
 ```SQL
 use wcorpus;
@@ -52,3 +54,5 @@ Number of manually tagged (marked) sentences: 1519.
 ```SQL
 select count(*) from lemma_sentence_synset;`
 ```
+# References
+* Krizhanovsky A., Kirillov A., Krizhanovskaya N. (2018): [https://figshare.com/articles/WCorpus_mysql_database_with_texts_of_3_writers/5938150/1 WCorpus mysql database with texts of 3 writers]. Figshare. https://doi.org/10.6084/m9.figshare.5938150.v1 
