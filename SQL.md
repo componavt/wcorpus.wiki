@@ -1,6 +1,6 @@
 Series of SQL scripts to work with MySQL database _wcorpus_.
 
-You can play with small version of this [https://figshare.com/articles/WCorpus_mysql_database_with_texts_of_3_writers/5938150/1 database with texts of 3 writers].
+You can play with small version of this [database with texts of 3 writers](https://figshare.com/articles/WCorpus_mysql_database_with_texts_of_3_writers/5938150/1).
 
 Number of authors: 2264.
 ```SQL
