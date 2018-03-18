@@ -11,7 +11,7 @@ IDs of authors with parsed texts:
 select distinct author_id from texts,sentences where sentences.text_id=texts.id and included=1;`
 ```
 
-There are three authors with author_id: 423, 62, 298
+There are three authors with author_id: 423, 62, 298 (Fyodor Dostoevsky, Leo Tolstoy and Anton Chekhov).
 
 Number of texts written by 3 authors: 2651.
 ```SQL
