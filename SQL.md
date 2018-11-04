@@ -54,5 +54,13 @@ Number of manually tagged (marked) sentences: 1519.
 ```SQL
 select count(*) from lemma_sentence_synset;`
 ```
+
+# Machine-readable database schema #
+
+The structure (tables and relations) of the WCorpus database (database layout):
+
+![WCorpus database](https://raw.githubusercontent.com/componavt/wcorpus/master/doc/workbench/db_scheme.png)
+
+
 # References
 * Krizhanovsky A., Kirillov A., Krizhanovskaya N. (2018): WCorpus mysql database with texts of 3 writers. Figshare. https://doi.org/10.6084/m9.figshare.5938150.v1 
